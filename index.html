@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Lawson Wright. Application security and security engineering: threat modeling, secure code review, SAST and SCA, and detection engineering. M.S. candidate at Tennessee State University. CompTIA Security+.">
+<meta name="description" content="Lawson Wright. Software and security engineering: full-stack applications, threat modeling, secure code review, SAST and SCA, and detection engineering. M.S. candidate at Tennessee State University. CompTIA Security+.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Cybersecurity Portfolio - Lawson Wright">
-<meta property="og:description" content="Lawson Wright. Application security and security engineering: threat modeling, secure code review, SAST and SCA, and detection engineering. M.S. candidate at Tennessee State University. CompTIA Security+.">
-<title>Cybersecurity Portfolio - Lawson Wright</title>
+<meta property="og:title" content="Portfolio - Lawson Wright">
+<meta property="og:description" content="Lawson Wright. Software and security engineering: full-stack applications, threat modeling, secure code review, SAST and SCA, and detection engineering. M.S. candidate at Tennessee State University. CompTIA Security+.">
+<title>Portfolio - Lawson Wright</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -153,7 +153,7 @@
 <body>
 
 <div class="topnav">
-  <div class="tn-tag">Cybersecurity Portfolio</div>
+  <div class="tn-tag">Portfolio</div>
   <nav class="tn-links">
     <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
@@ -168,11 +168,12 @@
   <div class="main-col">
 
     <section class="hero">
-      <div class="hero-kicker">Application Security</div>
+      <div class="hero-kicker">Software and Security Engineering</div>
       <h1 class="hero-name">Lawson <span>Wright</span></h1>
-      <p class="hero-desc">My approach to security started with a computer science foundation: I build the system, then I test where access, input, and dependencies fail. The work here is that practice: <strong>access control checked against its own threat model, detection that stays tied to the evidence, a public intake API reduced to the requests it should accept, and faculty-supervised research on what a software inventory actually proves.</strong> Before it, I ran network operations on Cisco switches and routers. I'm earning an M.S. in Cybersecurity and Networking at Tennessee State University, and I hold CompTIA Security+.</p>
+      <p class="hero-desc">I build software, then I test where access, input, and dependencies fail. The work here is that practice: <strong>a client portal and lead-intake system running for my business, access control checked against its own threat model, detection that stays tied to the evidence, and faculty-supervised research on what a software inventory actually proves.</strong> Before it, I ran network operations on Cisco switches and routers. I'm earning an M.S. in Cybersecurity and Networking at Tennessee State University, and I hold CompTIA Security+.</p>
       <div class="card-label">Areas of Expertise</div>
       <div class="hero-chips">
+        <span class="chip">Full-Stack Development</span>
         <span class="chip">Application Security Testing</span>
         <span class="chip">Secure Code Review</span>
         <span class="chip">Threat Modeling</span>
@@ -200,7 +201,7 @@
             <div class="pj-title">Secure Employee Management System</div>
             <div class="pj-date">Nov 2026 – Present</div>
           </div>
-          <p class="pj-desc">This system is built so the threat model stays in charge of the controls. I mapped 13 STRIDE threats to NIST SP 800-53 and documented the residual gaps and the risk rationale. Least privilege for three roles (@PreAuthorize), a leave workflow that blocks self-approval, NIST AC-7 lockout, salted BCrypt, CSRF protection, enumeration-safe logins, and an audit log that excludes secrets are what that model required. I then checked SQL injection and stored XSS on the three surfaces a user can reach: login, leave requests, and the audit log, by code review, manual payloads, and automated tests. 44 JUnit 5 tests cover auth, RBAC, lockout, audit, and injection. Claude and Cursor helped draft them, and I reviewed each one against the model. CodeQL, Dependabot, and OWASP Dependency-Check run in GitHub. Those scans found a high-severity regex denial-of-service bug, which I fixed, and dependency CVEs fell from 61 to 34, a 44% reduction.</p>
+          <p class="pj-desc">This system is built so the threat model stays in charge of the controls. I mapped 13 STRIDE threats to NIST SP 800-53 and documented the residual gaps and the risk rationale. Least privilege for three roles (@PreAuthorize), a leave workflow that blocks self-approval, NIST AC-7 lockout, salted BCrypt, CSRF protection, enumeration-safe logins, and an audit log that excludes secrets are what that model required. I then checked SQL injection and stored XSS on the three surfaces a user can reach: login, leave requests, and the audit log, by code review, manual payloads, and automated tests. 49 JUnit 5 tests cover auth, RBAC, lockout, audit, and injection. Claude and Cursor helped draft them, and I reviewed each one against the model. CodeQL, Dependabot, and OWASP Dependency-Check run in GitHub. Those scans found a high-severity regex denial-of-service bug, which I fixed, and dependency CVEs fell from 61 to 34, a 44% reduction.</p>
           <div class="pj-foot">
             <div class="pj-tags"><span>java</span><span>spring boot</span><span>spring security</span><span>sqlite</span><span>junit 5</span><span>codeql</span><span>NIST 800-53</span></div>
             <div class="pj-links"><a href="https://github.com/Law-wright/Secure-Employee-Management-System-SEMS-" target="_blank" rel="noopener">github ↗</a></div>
@@ -221,12 +222,12 @@
 
         <div class="project-card">
           <div class="pj-head">
-            <div class="pj-title">Wright Intelligent Systems</div>
+            <div class="pj-title">Secure Lead Intake and Client Portal</div>
             <div class="pj-date">Mar 2026 – Present</div>
           </div>
-          <p class="pj-desc">The client portal let any signed-in user read client data. I enforced row-level security on 7 PostgreSQL tables and narrowed that access to admin-only. On the public lead-intake API, I added an origin allowlist, server-side Turnstile bot checks, fail-closed rate limiting at 5 requests per IP per 10 minutes, HTML sanitization, and a strict content security policy. The stack is Supabase, PostgreSQL, TypeScript, and Cloudflare.</p>
+          <p class="pj-desc">As freelance work, I build websites, client intake systems, and workflow setups for businesses. I built a React and TypeScript admin portal, now in use with live clients, and an automated lead-intake API that validates, rate-limits, and stores leads and sends email alerts. I launched a live site for Alabama Lawns and More with a photo manager the owner updates without a developer, and I am building a portfolio and booking site for The Colection. Security is built in: row-level security on 7 PostgreSQL tables narrowed client data from any signed-in user to admin-only, and the public API has an origin allowlist, server-side Turnstile bot checks, fail-closed rate limiting at 5 requests per IP per 10 minutes, HTML sanitization, and a strict content security policy.</p>
           <div class="pj-foot">
-            <div class="pj-tags"><span>supabase</span><span>postgresql</span><span>typescript</span><span>cloudflare</span><span>row-level security</span></div>
+            <div class="pj-tags"><span>react</span><span>typescript</span><span>supabase</span><span>postgresql</span><span>cloudflare</span><span>row-level security</span></div>
           </div>
         </div>
 
@@ -294,7 +295,7 @@
     <div class="card">
       <div class="pc-header">
         <div class="pc-name">Lawson Wright</div>
-        <div class="pc-role">Application Security · Security Engineering · Cybersecurity Analyst</div>
+        <div class="pc-role">Software Engineering · Application Security · Security Engineering</div>
       </div>
       <div class="pc-list">
         <div class="pc-item">M.S. Cybersecurity and Networking in progress, GPA 3.77; B.S. Computer Science, GPA 3.69</div>
@@ -343,7 +344,7 @@
 </div>
 
 <div class="footer">
-  <span>Cybersecurity Portfolio</span>
+  <span>Portfolio</span>
   <span>© 2026</span>
 </div>
 
